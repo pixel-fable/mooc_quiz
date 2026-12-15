@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "noImplicitAny": false,
+    "strictNullChecks": false,
+    "useUnknownInCatchVariables": false,
+    "resolveJsonModule": true,
+    "types": ["node"]
+  },
+  "include": [
+    "../run_lesson_quizzes.mjs",
+    "../run_all.mjs",
+    "../tools/**/*.mjs",
+    "tests/quizlite.harness.mjs"
+  ],
+  "exclude": ["node_modules", "dist", "src/35-quiz-lite.js"]
+}

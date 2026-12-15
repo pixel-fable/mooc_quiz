@@ -1,0 +1,27 @@
+{
+  "id": "media.harvest",
+  "title": "抓取 m3u8 / 媒体地址",
+  "capability": "media",
+  "layer": "capability",
+  "interface": ["locate", "observe", "download"],
+  "runtime": ["extension", "cdp"],
+  "sites": ["icourse163"],
+  "policy": ["rateLimit"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "v5.1.0",
+    "file": "extension/",
+    "lines": "media hook",
+    "relation": "borrow-idea"
+  },
+  "tests": {
+    "unit": "quizauto/tests/media-text.test.mjs",
+    "fake": "quizauto/tests/media-text.test.mjs",
+    "real": ""
+  },
+  "status": "dry-run",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

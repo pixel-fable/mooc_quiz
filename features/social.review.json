@@ -1,0 +1,27 @@
+{
+  "id": "social.review",
+  "title": "作业互评 / 自评",
+  "capability": "social",
+  "layer": "capability",
+  "interface": ["locate", "review", "verify"],
+  "runtime": ["cdp", "page"],
+  "sites": ["icourse163"],
+  "policy": ["live", "permit", "pace", "reviewMode"],
+  "source": {
+    "repo": "jiyeguang25/mooc-peer-review-helper",
+    "license": "MIT",
+    "version": "v3.5.0 (commit 57f36e9)",
+    "file": "mooc-peer-review-helper.user.js",
+    "lines": "review/self-review workflow",
+    "relation": "port"
+  },
+  "tests": {
+    "unit": "quizauto/tests/review-helper.test.mjs",
+    "fake": "quizauto/tests/capabilities.test.mjs",
+    "real": ""
+  },
+  "status": "ported",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

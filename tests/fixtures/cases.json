@@ -1,0 +1,12 @@
+[
+  { "name": "判断题选A", "type": "judgement", "answer": "A", "options": ["正确", "错误"], "expect": { "finish": true, "index": 0 } },
+  { "name": "判断题选B", "type": "judgement", "answer": "B", "options": ["正确", "错误"], "expect": { "finish": true, "index": 1 } },
+  { "name": "判断按文本", "type": "judgement", "answer": "错误", "options": ["正确", "错误"], "expect": { "finish": true, "index": 1 } },
+  { "name": "单选字母越界", "type": "single", "answer": "E", "options": ["甲", "乙"], "expect": { "finish": false } },
+  { "name": "单选答案为空", "type": "single", "answer": "", "options": ["甲"], "expect": { "finish": false } },
+  { "name": "多选AC", "type": "multiple", "answer": "AC", "options": ["甲", "乙", "丙", "丁"], "expect": { "finish": true, "indices": [0, 2] } },
+  { "name": "多选全不匹配", "type": "multiple", "answer": "XY", "options": ["甲", "乙"], "expect": { "finish": false } },
+  { "name": "填空正常", "type": "completion", "answer": "WeChat Moments", "expect": { "finish": true, "value": "WeChat Moments" } },
+  { "name": "填空空白", "type": "completion", "answer": "   ", "expect": { "finish": false } },
+  { "name": "未知题型必须失败", "type": "sort", "answer": "BADC", "options": ["甲", "乙"], "expect": { "finish": false } }
+]

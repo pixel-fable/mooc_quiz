@@ -1,0 +1,500 @@
+[
+  {
+    "num": 1,
+    "stem": "— How long have you been learning English?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "For three years"
+      },
+      {
+        "letter": "B",
+        "text": "Since three years"
+      },
+      {
+        "letter": "C",
+        "text": "In three years"
+      },
+      {
+        "letter": "D",
+        "text": "Three years ago"
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 2,
+    "stem": "If it ______ tomorrow, we will cancel the picnic.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "will rain"
+      },
+      {
+        "letter": "B",
+        "text": "rains"
+      },
+      {
+        "letter": "C",
+        "text": "rained"
+      },
+      {
+        "letter": "D",
+        "text": "is raining"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 3,
+    "stem": "Choose the two sentences that are grammatically correct. (多选)",
+    "options": [
+      {
+        "letter": "A",
+        "text": "Neither of the students were present."
+      },
+      {
+        "letter": "B",
+        "text": "Neither of the students was present."
+      },
+      {
+        "letter": "C",
+        "text": "He suggested that she go to bed early."
+      },
+      {
+        "letter": "D",
+        "text": "He suggested that she goes to bed early."
+      }
+    ],
+    "answer": "BC",
+    "option_index": [
+      1,
+      2
+    ]
+  },
+  {
+    "num": 4,
+    "stem": "【判断题】The word \"children\" is the plural form of \"child\".",
+    "options": [
+      {
+        "letter": "A",
+        "text": "True"
+      },
+      {
+        "letter": "B",
+        "text": "False"
+      }
+    ],
+    "answer": "T",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 5,
+    "stem": "She apologized ______ being late for the meeting.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "to"
+      },
+      {
+        "letter": "B",
+        "text": "for"
+      },
+      {
+        "letter": "C",
+        "text": "at"
+      },
+      {
+        "letter": "D",
+        "text": "with"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 6,
+    "stem": "Which sentence uses the passive voice correctly?",
+    "options": [
+      {
+        "letter": "A",
+        "text": "The book was written by Lu Xun."
+      },
+      {
+        "letter": "B",
+        "text": "The book written by Lu Xun."
+      },
+      {
+        "letter": "C",
+        "text": "The book is wrote by Lu Xun."
+      },
+      {
+        "letter": "D",
+        "text": "The book was wrote by Lu Xun."
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 7,
+    "stem": "The concert ______ by the time we arrived.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "had already started"
+      },
+      {
+        "letter": "B",
+        "text": "has already started"
+      },
+      {
+        "letter": "C",
+        "text": "already started"
+      },
+      {
+        "letter": "D",
+        "text": "was already start"
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 8,
+    "stem": "Choose the correct meaning of \"give up\".",
+    "options": [
+      {
+        "letter": "A",
+        "text": "放弃"
+      },
+      {
+        "letter": "B",
+        "text": "赠送"
+      },
+      {
+        "letter": "C",
+        "text": "举起"
+      },
+      {
+        "letter": "D",
+        "text": "让步"
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 9,
+    "stem": "______ hard he tried, he could not open the door.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "However"
+      },
+      {
+        "letter": "B",
+        "text": "Whatever"
+      },
+      {
+        "letter": "C",
+        "text": "No matter"
+      },
+      {
+        "letter": "D",
+        "text": "Although"
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 10,
+    "stem": "【判断题】\"I am used to get up early\" is grammatically correct.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "True"
+      },
+      {
+        "letter": "B",
+        "text": "False"
+      }
+    ],
+    "answer": "F",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 11,
+    "stem": "He speaks English ______ than his brother.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "more fluent"
+      },
+      {
+        "letter": "B",
+        "text": "more fluently"
+      },
+      {
+        "letter": "C",
+        "text": "most fluently"
+      },
+      {
+        "letter": "D",
+        "text": "fluentlier"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 12,
+    "stem": "The report ______ by the manager next Monday.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "will be submitted"
+      },
+      {
+        "letter": "B",
+        "text": "will submit"
+      },
+      {
+        "letter": "C",
+        "text": "is submit"
+      },
+      {
+        "letter": "D",
+        "text": "submits"
+      }
+    ],
+    "answer": "A",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 13,
+    "stem": "Choose the two correct ones. (多选)",
+    "options": [
+      {
+        "letter": "A",
+        "text": "I look forward to hearing from you."
+      },
+      {
+        "letter": "B",
+        "text": "I look forward to hear from you."
+      },
+      {
+        "letter": "C",
+        "text": "She is good at drawing."
+      },
+      {
+        "letter": "D",
+        "text": "She is good at draw."
+      }
+    ],
+    "answer": "AC",
+    "option_index": [
+      0,
+      2
+    ]
+  },
+  {
+    "num": 14,
+    "stem": "Not until he got home ______ that he had left his keys in the office.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "he realized"
+      },
+      {
+        "letter": "B",
+        "text": "did he realize"
+      },
+      {
+        "letter": "C",
+        "text": "he did realize"
+      },
+      {
+        "letter": "D",
+        "text": "realized he"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 15,
+    "stem": "The number of students in our class ______ 45.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "are"
+      },
+      {
+        "letter": "B",
+        "text": "is"
+      },
+      {
+        "letter": "C",
+        "text": "were"
+      },
+      {
+        "letter": "D",
+        "text": "have been"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 16,
+    "stem": "I would rather you ______ tomorrow.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "come"
+      },
+      {
+        "letter": "B",
+        "text": "came"
+      },
+      {
+        "letter": "C",
+        "text": "will come"
+      },
+      {
+        "letter": "D",
+        "text": "coming"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 17,
+    "stem": "She has lived in Shanghai ______ 2010.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "for"
+      },
+      {
+        "letter": "B",
+        "text": "since"
+      },
+      {
+        "letter": "C",
+        "text": "from"
+      },
+      {
+        "letter": "D",
+        "text": "in"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 18,
+    "stem": "Choose the sentence with the correct word order.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "I yesterday went to the park."
+      },
+      {
+        "letter": "B",
+        "text": "Yesterday I went to the park."
+      },
+      {
+        "letter": "C",
+        "text": "Went I yesterday to the park."
+      },
+      {
+        "letter": "D",
+        "text": "To the park yesterday I went."
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  },
+  {
+    "num": 19,
+    "stem": "【判断题】\"Information\" is an uncountable noun.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "True"
+      },
+      {
+        "letter": "B",
+        "text": "False"
+      }
+    ],
+    "answer": "T",
+    "option_index": [
+      0
+    ]
+  },
+  {
+    "num": 20,
+    "stem": "By the end of last year, they ______ the bridge.",
+    "options": [
+      {
+        "letter": "A",
+        "text": "have built"
+      },
+      {
+        "letter": "B",
+        "text": "had built"
+      },
+      {
+        "letter": "C",
+        "text": "built"
+      },
+      {
+        "letter": "D",
+        "text": "will build"
+      }
+    ],
+    "answer": "B",
+    "option_index": [
+      1
+    ]
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "id": "assignment.submit",
+  "title": "单元作业提交（书面 / 口头）",
+  "capability": "assignment",
+  "layer": "capability",
+  "interface": ["locate", "compose", "submit", "verify"],
+  "runtime": ["cdp"],
+  "sites": ["icourse163"],
+  "policy": ["live", "permit", "submitMode"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "working-tree-20261215",
+    "file": "packages/site-icourse163/assignment-submit.mjs",
+    "lines": "createAssignmentSubmitPorts",
+    "relation": "port"
+  },
+  "tests": {
+    "unit": "quizauto/tests/assignment-submit.test.mjs",
+    "fake": "quizauto/tests/assignment-submit.test.mjs",
+    "real": "artifacts/submissions_20261215/"
+  },
+  "status": "verified",
+  "evidence": [
+    "artifacts/assignment_live_20261215/",
+    "artifacts/subagent_assignment-live_20261215.md",
+    "artifacts/assignment_resubmit_20261215/",
+    "artifacts/subagent_assignment-resubmit_20261215.md",
+    "artifacts/submissions_20261215/",
+    "artifacts/docx_submission_20261215.md"
+  ],
+  "canonical": true,
+  "replaces": []
+}

@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "note": "SAMPLE DATA ONLY. This is a tiny synthetic answer bank for tests and demos; replace it with your own answer_bank.json. The author's real course answers are not included in this public repository.",
+    "judge_symbol_order": "A=对(True), B=错(False)",
+    "generated": "2026-12-15",
+    "example": true
+  },
+  "units": {
+    "1": {
+      "quiz_id": "1000000001",
+      "items": [
+        {
+          "q": 1,
+          "type": "choice",
+          "a": "A",
+          "stem": "Sample single-choice question"
+        },
+        {
+          "q": 2,
+          "type": "judge",
+          "a": "T",
+          "stem": "Sample true/false question"
+        },
+        {
+          "q": 3,
+          "type": "blank",
+          "a": "sample",
+          "stem": "Sample fill-in-the-blank question"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "platform": "icourse163",
+  "name": "大学英语口语（苏州职业技术大学）",
+  "courseKey": "JSSVC-1207554802",
+  "termId": "1488569457",
+  "policy": {
+    "submitQuiz": "machine",
+    "submitUnitQuiz": "human",
+    "pace": 1500,
+    "maxPerRun": 6,
+    "onUnknownType": "strict"
+  }
+}

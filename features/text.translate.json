@@ -1,0 +1,27 @@
+{
+  "id": "text.translate",
+  "title": "页面 / 字幕翻译",
+  "capability": "text",
+  "layer": "capability",
+  "interface": ["locate", "run", "verify"],
+  "runtime": ["extension"],
+  "sites": ["*"],
+  "policy": ["rateLimit"],
+  "source": {
+    "repo": "FluentRead/FluentRead",
+    "license": "GPL-3.0",
+    "version": "",
+    "file": "",
+    "lines": "",
+    "relation": "borrow-idea"
+  },
+  "tests": {
+    "unit": "quizauto/tests/media-text.test.mjs",
+    "fake": "quizauto/tests/media-text.test.mjs",
+    "real": ""
+  },
+  "status": "dry-run",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

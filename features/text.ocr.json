@@ -1,0 +1,27 @@
+{
+  "id": "text.ocr",
+  "title": "抽帧 OCR（Windows OCR）",
+  "capability": "text",
+  "layer": "capability",
+  "interface": ["locate", "run", "verify"],
+  "runtime": ["python", "uia"],
+  "sites": ["*"],
+  "policy": ["rateLimit"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "working-tree",
+    "file": "mid_frames.py",
+    "lines": "frames",
+    "relation": "tool"
+  },
+  "tests": {
+    "unit": "quizauto/tests/media-text.test.mjs",
+    "fake": "quizauto/tests/media-text.test.mjs",
+    "real": ""
+  },
+  "status": "dry-run",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

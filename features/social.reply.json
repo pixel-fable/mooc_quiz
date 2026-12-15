@@ -1,0 +1,30 @@
+{
+  "id": "social.reply",
+  "title": "课堂讨论回复",
+  "capability": "social",
+  "layer": "capability",
+  "interface": ["locate", "publish", "verify"],
+  "runtime": ["cdp"],
+  "sites": ["icourse163"],
+  "policy": ["live", "permit", "pace"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "working-tree-20261215",
+    "file": "packages/site-icourse163/discuss.mjs",
+    "lines": "createDiscussPorts",
+    "relation": "port"
+  },
+  "tests": {
+    "unit": "quizauto/tests/discuss.test.mjs",
+    "fake": "quizauto/tests/discuss.test.mjs",
+    "real": "artifacts/b5_discuss_live_20261214.log"
+  },
+  "status": "verified",
+  "evidence": [
+    "artifacts/b5_discuss_live_20261214.log",
+    "docs/02_操作指南/测试记录_20261214_B5全量.md"
+  ],
+  "canonical": true,
+  "replaces": []
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.mooc_quiz/features/feature-card.schema.json",
+  "title": "Feature Card",
+  "description": "功能库功能卡（功能库设计 v1 §4）。只登记与索引，不放大段源码。",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "capability",
+    "layer",
+    "interface",
+    "runtime",
+    "sites",
+    "policy",
+    "source",
+    "tests",
+    "status",
+    "evidence",
+    "canonical",
+    "replaces"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)+$"
+    },
+    "title": { "type": "string", "minLength": 1 },
+    "capability": { "type": "string", "minLength": 1 },
+    "layer": { "type": "string", "const": "capability" },
+    "interface": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "minItems": 1
+    },
+    "runtime": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "sites": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "policy": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "source": {
+      "type": "object",
+      "required": ["repo", "license", "version", "file", "lines", "relation"],
+      "properties": {
+        "repo": { "type": "string" },
+        "license": { "type": "string" },
+        "version": { "type": "string" },
+        "file": { "type": "string" },
+        "lines": { "type": "string" },
+        "relation": {
+          "type": "string",
+          "enum": ["port", "borrow-idea", "tool", "reject"]
+        }
+      },
+      "additionalProperties": false
+    },
+    "tests": {
+      "type": "object",
+      "required": ["unit", "fake", "real"],
+      "properties": {
+        "unit": { "type": "string" },
+        "fake": { "type": "string" },
+        "real": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "status": {
+      "type": "string",
+      "enum": ["planned", "ported", "dry-run", "verified", "deprecated"]
+    },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "canonical": { "type": "boolean" },
+    "replaces": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": false
+}

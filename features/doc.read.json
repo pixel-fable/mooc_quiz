@@ -1,0 +1,27 @@
+{
+  "id": "doc.read",
+  "title": "文档下载 / 阅读",
+  "capability": "doc",
+  "layer": "capability",
+  "interface": ["locate", "play", "verify"],
+  "runtime": ["cdp"],
+  "sites": ["icourse163"],
+  "policy": ["pace"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "working-tree-20261215",
+    "file": "packages/site-icourse163/ports.mjs",
+    "lines": "playDoc/verifyMedia",
+    "relation": "port"
+  },
+  "tests": {
+    "unit": "quizauto/tests/ports.test.mjs",
+    "fake": "quizauto/tests/ports.test.mjs",
+    "real": "docs/02_操作指南/测试记录_20261214.md"
+  },
+  "status": "verified",
+  "evidence": ["docs/02_操作指南/测试记录_20261214.md"],
+  "canonical": true,
+  "replaces": []
+}

@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "generatedAt": "2026-12-15T12:51:14.702Z",
+  "library": "dist/quiz-automation.js",
+  "publicBundle": "dist/quiz-automation.public.js",
+  "exampleData": "data/example-data.js",
+  "files": [
+    "00-core.js",
+    "10-humanizer.js",
+    "20-question-bank.js",
+    "27-answer-providers.js",
+    "25-option-resolver.js",
+    "30-legacy-exam-adapter.js",
+    "32-mooc-runner.js",
+    "33-video-drive.js",
+    "34-popup-guard.js",
+    "35-quiz-lite.js",
+    "36-qbank-lookup.js",
+    "37-safe-click.js",
+    "35-hud.js",
+    "38-plugin-policy.js",
+    "40-engine.js",
+    "50-setup-panel.js",
+    "98-public.js"
+  ]
+}

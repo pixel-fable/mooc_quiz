@@ -1,0 +1,27 @@
+{
+  "id": "answer.lookup",
+  "title": "答案 source 链（平台 / 本地题库 / 远程 / 人工）",
+  "capability": "answer",
+  "layer": "capability",
+  "interface": ["lookup"],
+  "runtime": ["node", "cdp"],
+  "sites": ["*"],
+  "policy": ["noAnswer"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "MIT",
+    "version": "working-tree-20261215",
+    "file": "quizauto/src/27-answer-providers.js",
+    "lines": "answer provider chain",
+    "relation": "port"
+  },
+  "tests": {
+    "unit": "quizauto/tests/answer-live.test.mjs",
+    "fake": "quizauto/tests/answer-live.test.mjs",
+    "real": ""
+  },
+  "status": "ported",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

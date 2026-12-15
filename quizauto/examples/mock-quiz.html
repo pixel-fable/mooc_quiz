@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>QuizAutomation mock quiz</title>
+  <style>
+    body { font: 16px/1.6 sans-serif; margin: 32px; color: #1f2937; }
+    .exam-page { max-width: 820px; margin: 0 auto; }
+    .title { font-size: 24px; font-weight: 700; }
+    .subtitle { color: #6b7280; margin-bottom: 18px; }
+    .question { border: 1px solid #d1d5db; border-radius: 10px; padding: 18px; }
+    .type { color: #2563eb; font-size: 13px; }
+    .content { font-size: 18px; margin: 8px 0 16px; }
+    .option { display: block; margin: 8px 0; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; cursor: pointer; }
+    .option:hover { background: #f3f4f6; }
+    .toolbar { margin-top: 16px; display: flex; gap: 10px; }
+    .btn, .pre { padding: 8px 18px; border: 1px solid #cbd5e1; border-radius: 8px; background: #fff; cursor: pointer; }
+    #events { margin-top: 18px; color: #6b7280; font: 12px/1.5 monospace; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="exam-page">
+    <div class="title">安全合规测试</div>
+    <div class="subtitle">QuizAutomation demo · 公开示例题库</div>
+    <div class="question">
+      <div class="type">单选题</div>
+      <div class="content"></div>
+      <div class="options"></div>
+    </div>
+    <div class="toolbar">
+      <button class="pre">上一题</button>
+      <button class="btn">下一题</button>
+      <button class="btn">交卷</button>
+    </div>
+    <pre id="events"></pre>
+  </div>
+</div>
+
+<script>
+  const questions = [
+    {
+      title: '示例单选题：2 + 2 等于多少？',
+      options: ['4', '3', '2', '1']
+    },
+    {
+      title: '示例判断题：合成事件的 isTrusted 可以被 JS 伪造。',
+      options: ['正确', '错误']
+    }
+  ];
+  let index = 0;
+  const events = document.getElementById('events');
+
+  function log() {
+    events.textContent += Array.prototype.slice.call(arguments).join(' ') + '\n';
+  }
+
+  function render(i) {
+    const q = questions[i];
+    document.querySelector('.question .content').textContent = q.title;
+    document.querySelector('.question .options').innerHTML = q.options.map(function (text, n) {
+      const letter = String.fromCharCode(65 + n);
+      return '<label class="option"><input type="radio" name="answer" value="' + letter + '">' +
+        letter + '. ' + text + '</label>';
+    }).join('');
+    log('rendered question ' + (i + 1));
+  }
+
+  document.querySelector('.toolbar').addEventListener('click', function (event) {
+    const btn = event.target.closest('.btn');
+    if (!btn) return;
+    if (btn.textContent.trim() === '交卷') {
+      log('submit clicked (should NOT happen automatically)');
+      return;
+    }
+    if (index + 1 < questions.length) {
+      index += 1;
+      render(index);
+    } else {
+      document.querySelector('.toolbar').innerHTML =
+        '<button class="pre">上一题</button><button class="btn">交卷</button>';
+      log('no more next button; submit remains');
+    }
+  });
+
+  document.addEventListener('change', function (event) {
+    if (event.target && event.target.matches('.option input')) {
+      log('answer changed: ' + event.target.value);
+    }
+  });
+
+  render(0);
+</script>
+<script src="../dist/quiz-automation.js"></script>
+<script src="../data/example-data.js"></script>
+<script>
+  QuizAutomation.start({
+    adapter: 'legacyExam',
+    data: QuizAutomation.data.example,
+    preset: 'fast',
+    hud: true,
+    config: { onMiss: 'skip' }
+  });
+</script>
+</body>
+</html>

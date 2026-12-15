@@ -1,0 +1,56 @@
+{
+  "manifest_version": 3,
+  "name": "MOOC 测验题目导出（本地）",
+  "version": "5.1.0",
+  "description": "打开中国大学MOOC测验页时自动上报题目、自动打开听力音频页取原文、并把本机算出的答案自动回填（绝不点提交）。全程本地。",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.icourse163.org/*"
+      ],
+      "js": [
+        "media_hook.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    },
+    {
+      "matches": [
+        "*://*.icourse163.org/*",
+        "*://*.clewm.net/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": false
+    },
+    {
+      "matches": [
+        "*://*.study.163.com/*",
+        "*://*.127.net/*"
+      ],
+      "js": [
+        "media_hook.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ],
+  "background": {
+    "service_worker": "bg.js"
+  },
+  "permissions": [
+    "tabs",
+    "downloads",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "*://*.icourse163.org/*",
+    "*://*.clewm.net/*",
+    "http://127.0.0.1/*",
+    "http://localhost/*"
+  ]
+}

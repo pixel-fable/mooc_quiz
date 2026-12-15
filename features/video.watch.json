@@ -1,0 +1,27 @@
+{
+  "id": "video.watch",
+  "title": "视频观看并触发弹题（子 attempt）",
+  "capability": "video",
+  "layer": "capability",
+  "interface": ["locate", "play", "observe", "verify"],
+  "runtime": ["cdp"],
+  "sites": ["icourse163"],
+  "policy": ["pace"],
+  "source": {
+    "repo": "weiy02/ChinaMOOC-Auto",
+    "license": "MIT",
+    "version": "v2.1.3",
+    "file": "quizauto/src/34-popup-guard.js",
+    "lines": "popup guard",
+    "relation": "borrow-idea"
+  },
+  "tests": {
+    "unit": "",
+    "fake": "",
+    "real": ""
+  },
+  "status": "planned",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "interactive.question",
+  "title": "视频内弹题作答（interactive.question）",
+  "capability": "interactive",
+  "layer": "capability",
+  "interface": ["locate", "read", "answer", "fill", "submit", "verify"],
+  "runtime": ["cdp"],
+  "sites": ["icourse163"],
+  "policy": ["submitMode", "permit"],
+  "source": {
+    "repo": "weiy02/ChinaMOOC-Auto",
+    "license": "MIT",
+    "version": "v2.1.3",
+    "file": "quizauto/src/34-popup-guard.js",
+    "lines": "popup question",
+    "relation": "borrow-idea"
+  },
+  "tests": {
+    "unit": "",
+    "fake": "",
+    "real": ""
+  },
+  "status": "planned",
+  "evidence": [],
+  "canonical": true,
+  "replaces": []
+}

@@ -1,0 +1,26 @@
+{
+  "name": "quiz-automation",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Reusable browser automation engine for quiz/exam pages with adapters, answer providers, humanized input, safety guards and plugin policy.",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node --check dist/quiz-automation.js && node --check dist/quiz-automation.public.js",
+    "test": "node tests/provider-policy.test.js",
+    "typecheck": "tsc --noEmit",
+    "harness": "node tests/quizlite.harness.mjs",
+    "test:all": "node ../packages/core/pipeline.test.mjs && node ../packages/core/index.test.mjs && node ../packages/core/state.test.mjs && node ../packages/core/quota.test.mjs && node ../packages/core/stemstore.test.mjs && node ../packages/core/stem.test.mjs && node ../tests/fixtures/run-cases.mjs && node ../packages/core/resolve.test.mjs && node tests/quizlite.harness.mjs && node tests/ports.test.mjs && node tests/safety.test.mjs && node tests/auto-submit.test.mjs && node tests/auto-submit-flow.test.mjs && node tests/safety-legacy.test.mjs && node tests/control-hmi.test.mjs && node tests/hmi-commands.test.mjs && node tests/hmi-mode.test.mjs && node tests/controller.test.mjs && node tests/controller-worker.test.mjs && node tests/mooc-runner.test.js && node tests/provider-policy.test.js && node tests/capabilities.test.mjs && node tests/control-extras.test.mjs && node tests/answer-live.test.mjs && node tests/permit-gate.test.mjs && node tests/hmi-permit-alarm.test.mjs && node tests/actual-adapter.test.mjs && node tests/assignment.test.mjs && node tests/media-text.test.mjs && node tests/review-helper.test.mjs && node tests/permit-runtime.test.mjs && node tests/assignment-submit.test.mjs && node tests/actual-host.test.mjs && node tests/il-callsites.test.mjs && node tests/media-text-runner.test.mjs && node tests/assignment-permit.test.mjs && node tests/actual-cli.test.mjs && node tests/review-discuss-permit.test.mjs && node tests/discuss.test.mjs && node tests/observer.test.mjs && node tests/like-exchange.test.mjs && node tests/legacy-spoc.test.mjs && node tests/popup-guard.test.mjs && node tests/testrun-permit.test.mjs && node tests/fill-choice-match.test.mjs && node tests/exam.test.mjs",
+    "verify": "npm run typecheck && npm run test:all && npm run build",
+    "coverage": "c8 --reporter=text --reporter=text-summary node tests/quizlite.harness.mjs",
+    "test:core": "node ../packages/core/resolve.test.mjs",
+    "test:cases": "node ../tests/fixtures/run-cases.mjs",
+    "test:stem": "node ../packages/core/stem.test.mjs",
+    "test:flow": "node ../packages/core/pipeline.test.mjs",
+    "test:entry": "node ../packages/core/index.test.mjs"
+  },
+  "devDependencies": {
+    "c8": "^12.0.0",
+    "happy-dom": "^21.0.4",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15",
+  "description": "能力功能卡清单；每张卡对应同目录的 <id>.json。状态以卡内为准，不以本清单推断。",
+  "cards": [
+    "quiz.attempt",
+    "video.complete",
+    "video.watch",
+    "interactive.question",
+    "doc.read",
+    "social.reply",
+    "social.review",
+    "answer.lookup",
+    "assignment.submit",
+    "media.harvest",
+    "text.transcribe",
+    "text.ocr",
+    "text.translate"
+  ]
+}

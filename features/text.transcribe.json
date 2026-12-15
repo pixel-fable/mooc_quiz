@@ -1,0 +1,32 @@
+{
+  "id": "text.transcribe",
+  "title": "语音转写（faster-whisper）",
+  "capability": "text",
+  "layer": "capability",
+  "interface": ["locate", "run", "verify"],
+  "runtime": ["python"],
+  "sites": ["*"],
+  "policy": ["rateLimit"],
+  "source": {
+    "repo": "local:mooc_quiz",
+    "license": "project",
+    "version": "working-tree",
+    "file": "tools/_whisper.py",
+    "lines": "faster-whisper runner (small)",
+    "relation": "tool"
+  },
+  "tests": {
+    "unit": "quizauto/tests/media-text.test.mjs",
+    "fake": "quizauto/tests/media-text-runner.test.mjs",
+    "real": "artifacts/text_runner_20261215/REPORT.md"
+  },
+  "status": "verified",
+  "evidence": [
+    "artifacts/text_runner_20261215/REPORT.md",
+    "artifacts/text_runner_20261215/result_numbers.json",
+    "artifacts/text_runner_20261215/result_history.json",
+    "artifacts/text_runner_20261215/result_extreme1.json"
+  ],
+  "canonical": true,
+  "replaces": []
+}

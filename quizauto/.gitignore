@@ -1,0 +1,20 @@
+# 私有真实题库，不进入公开仓库
+private/
+data/legacy-exam-1000.js
+manifest.private.json
+
+# 内嵌真实题库的私有构建产物
+dist/quiz-automation.bundle.js
+dist/*.private.js
+
+# 本地测试产物
+tests/.chrome*/
+tests/chrome_*
+tests/*.png
+tests/mock-*.html
+examples/*-local.html
+
+# 系统/编辑器
+Thumbs.db
+.DS_Store
+*.log

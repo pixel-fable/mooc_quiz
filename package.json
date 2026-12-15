@@ -1,0 +1,29 @@
+{
+  "name": "mooc-quiz",
+  "private": true,
+  "description": "Browser automation for icourse163, structured with soft-PLC ideas: SafetyGate, Controller, FSM, CDP ports and a capability registry.",
+  "scripts": {
+    "sync": "node tools/sync.mjs",
+    "sync:check": "node tools/sync.mjs --check",
+    "sync:watch": "node tools/sync.mjs --watch",
+    "where": "node tools/where.mjs",
+    "gh:list": "node tools/gh-add.mjs --list",
+    "gh:add": "node tools/gh-add.mjs",
+    "verify": "cd quizauto && npm run verify",
+    "db:import": "node tools/db-import.mjs",
+    "api:serve": "node tools/api-server.mjs",
+    "like:serve": "node tools/api-server.mjs",
+    "like:worker": "node bin/relay-worker.mjs",
+    "test:like": "node quizauto/tests/like-exchange.test.mjs && node quizauto/tests/legacy-spoc.test.mjs && node tests/like-exchange-api.test.mjs",
+    "backend:test": "node tests/storage-api.test.mjs && node tests/like-exchange-api.test.mjs && node quizauto/tests/like-exchange.test.mjs && node quizauto/tests/legacy-spoc.test.mjs"
+  },
+  "version": "1.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pixel-fable/mooc_quiz.git"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
